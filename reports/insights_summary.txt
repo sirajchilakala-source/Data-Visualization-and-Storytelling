@@ -1,0 +1,103 @@
+SUPERSTORE SALES PERFORMANCE ANALYSIS
+Dataset: Deterministic synthetic practice data; not the official Sample Superstore dataset.
+All findings below are calculated from the 24 included sales rows.
+
+DATA INSPECTION AND CLEANING
+Input rows: 24
+Input columns: 20
+Exact duplicate rows removed: 0
+Rows removed for missing/invalid required IDs, dates, or measures: 0
+Clean rows: 24
+Missing postal codes retained as blank: 6
+Date range: 2022-01-15 to 2023-12-15
+Dates parsed to date values; Month Start and Year derived from Order Date.
+
+KPIs
+Total Sales: $24,400.00
+Total Profit: $3,665.00
+Total Orders (distinct Order ID): 24
+Average Order Value (sales / distinct orders): $1,016.67
+Total Quantity Sold: 63
+Profit Margin (profit / sales): 15.02%
+
+SALES BY REGION
+  South: $7,600.00
+  East: $5,850.00
+  Central: $5,700.00
+  West: $5,250.00
+
+SALES BY CATEGORY
+  Technology: $11,800.00
+  Furniture: $6,800.00
+  Office Supplies: $5,800.00
+
+PROFIT BY SUB-CATEGORY (lowest first)
+  Tables: -$600.00
+  Binders: $175.00
+  Storage: $210.00
+  Paper: $600.00
+  Accessories: $670.00
+  Copiers: $740.00
+  Chairs: $760.00
+  Phones: $1,110.00
+
+SALES BY SEGMENT
+  Corporate: $11,150.00
+  Consumer: $9,650.00
+  Home Office: $3,600.00
+
+TOP PRODUCTS BY SALES
+  Superphone X: $5,200.00
+  Ergo Chair: $3,800.00
+  Work Copier Pro: $3,500.00
+  Office Paper Pack: $3,450.00
+  Keyboard Set: $3,100.00
+
+YEARLY SALES
+  2022: $10,900.00
+  2023: $13,500.00
+
+MONTHLY SALES (chronological)
+  2022-01: $1,200.00
+  2022-02: $900.00
+  2022-03: $500.00
+  2022-04: $1,600.00
+  2022-05: $700.00
+  2022-06: $600.00
+  2022-07: $1,400.00
+  2022-08: $800.00
+  2022-09: $450.00
+  2022-10: $1,100.00
+  2022-11: $650.00
+  2022-12: $1,000.00
+  2023-01: $1,500.00
+  2023-02: $1,100.00
+  2023-03: $650.00
+  2023-04: $1,900.00
+  2023-05: $850.00
+  2023-06: $750.00
+  2023-07: $1,700.00
+  2023-08: $1,000.00
+  2023-09: $550.00
+  2023-10: $1,400.00
+  2023-11: $800.00
+  2023-12: $1,300.00
+
+CALCULATED BUSINESS INSIGHTS
+1. Sales increased from $10,900.00 in 2022 to $13,500.00 in 2023, a 23.85% increase.
+2. Technology leads category sales at $11,800.00, about 48.36% of all sales.
+3. South has the highest regional sales ($7,600.00); West has the lowest ($5,250.00).
+4. Tables generated a combined loss of $600.00. The four table sales rows each used a 30% discount; review discount and cost assumptions before making pricing decisions.
+5. Corporate is the largest segment by sales ($11,150.00); Home Office is the smallest ($3,600.00).
+6. Superphone X is the highest-sales product ($5,200.00).
+7. Monthly sales peak in April 2023 ($1,900.00) and are lowest in September 2022 ($450.00). The sample is too small to establish seasonality.
+8. Total profit is $3,665.00 and the aggregate profit margin is 15.02%; preserve profit as well as sales in category and product comparisons.
+
+BUSINESS STORY
+What happened? The synthetic example records $24,400.00 in sales and $3,665.00 in profit across 24 orders. Sales were higher in 2023 than in 2022. Technology, the South region, Corporate customers, and Superphone X lead their respective sales groupings, while Tables is loss-making.
+
+Why did it happen? The grouped results show where sales and profit are concentrated, not why. In this example, the table rows coincide with 30% discounts and negative profit, but real costs and pricing rules would be needed to establish causation. The small synthetic sample also cannot support claims about seasonality or real customer behavior.
+
+What should the business improve? First validate the data and economics with actual transaction-level costs. Review table discounting and contribution margin; compare regional and segment profitability, not only sales; and assess whether technology leaders can be stocked and priced profitably. Investigate monthly peaks and dips on a longer real-data history before changing staffing or promotions. Test any pricing or assortment change against a measured baseline.
+
+Interpretation warning: Synthetic learning data only; these results are not findings about a real retailer.
